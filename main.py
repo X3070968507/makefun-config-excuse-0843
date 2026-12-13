@@ -11,11 +11,21 @@ Drafting notes (economy pass):
   Final:   move the punchline to the end after a colon, cut every
             word that does not set up "400-line config file" or
             land "emotional support YAML".
+  Revision: "gave" is passive for something you author; "wrote"
+            makes the confession active and pairs naturally with
+            a config file, so the setup reads faster.
+  Revision 2 (after running it): the 67-char line landed, but the
+            excuse was not yet damning enough -- the config might
+            still do something. Adding "purely" admits all 400
+            lines are functionless, which is the real confession.
 """
 
 import os
 
-LINE = "I gave hello world a 400-line config file: emotional support YAML."
+# Built from setup + punchline so the colon beat stays explicit.
+SETUP = "I wrote hello world a 400-line config file"
+PUNCHLINE = "purely emotional support YAML"
+LINE = f"{SETUP}: {PUNCHLINE}."
 
 
 def main() -> None:
